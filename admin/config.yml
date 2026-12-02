@@ -42,3 +42,4 @@ collections:
           - { label: "Texte « Mon univers » (saute une ligne entre deux paragraphes)", name: "presentation", widget: "text" }
           - { label: "Citation", name: "citation", widget: "string", required: false }
           - { label: "Instagram (juste le pseudo)", name: "instagram", widget: "string", required: false }
+          - { label: "Lien WhatsApp (ex. https://wa.me/33612345678)", name: "whatsapp", widget: "string", required: false }

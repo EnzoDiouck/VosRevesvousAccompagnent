@@ -38,6 +38,9 @@
       var url = 'https://www.instagram.com/' + d.instagram.replace(/^@/, '') + '/';
       document.querySelectorAll('.insta-link').forEach(function (a) { a.href = url; a.hidden = false; });
     }
+    if (d.whatsapp) {
+      document.querySelectorAll('.whatsapp-link').forEach(function (a) { a.href = d.whatsapp; a.hidden = false; });
+    }
 
     document.getElementById('etapes').innerHTML = (d.etapes || []).map(function (e, i) {
       return '<li class="etape reveal">' +
